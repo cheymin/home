@@ -86,6 +86,12 @@ const friends: Friend[] = [
     avatar: "https://cdn.oopss.top/icon.jpg",
   },
   {
+    name: "试卷知识库",
+    desc: "高考真题逐题解析，答案默认折叠、卷首有答案速览",
+    href: "https://www.hehewo.com/",
+    avatar: "https://www.hehewo.com/assets/favicon.svg",
+  },
+  {
     name: "开往 · 友链接力",
     desc: "随机穿梭，前往一个未知的友链博客",
     href: "https://www.travellings.cn/go.html",
