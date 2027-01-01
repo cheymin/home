@@ -1,4 +1,4 @@
-const EMAIL = "1@346247.xyz";
+const EMAIL = "1@cheymin.top";
 
 const ICON = {
   github:
