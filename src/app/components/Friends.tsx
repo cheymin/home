@@ -89,7 +89,13 @@ const friends: Friend[] = [
     name: "试卷知识库",
     desc: "高考真题逐题解析，答案默认折叠、卷首有答案速览",
     href: "https://www.hehewo.com/",
-    avatar: "https://www.hehewo.com/assets/favicon.svg",
+    avatar: "https://www.hehewo.com/assets/favicon-512.png",
+  },
+  {
+    name: "W's Log",
+    desc: "记录技术探索、日常折腾与生活随想",
+    href: "https://www.is-w.com",
+    avatar: "https://www.is-w.com/avatar.webp",
   },
   {
     name: "开往 · 友链接力",
